@@ -9,8 +9,6 @@ Mission Atlas is an archive of robotic planetary science and astrophysics missio
 
 **Visit it at [mission-atlas.net](https://mission-atlas.net).**
 
-![The Mission Atlas home page](docs/screenshots/home.png)
-
 ## About this project
 
 Mission Atlas is a personal project by Haygen Warren. Highlights:
